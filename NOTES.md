@@ -7,10 +7,11 @@
 - Removed: the UAI/ICML "under review" lines, coursework, most course projects, high-school contests, TOEFL, the commented-out Stanford/visa block and the Telegram link.
 
 ## Still open
+- Rebuild cv.pdf in Overleaf: the homepage link is now borna-kh.com (local MiKTeX is broken).
+- Lovable site: canonical/og:url still point to borna-kh.lovable.app; change them to https://borna-kh.com.
 - STEPS: add the arXiv link when it is up.
 - Gibbs paper: update the venue once it is submitted to IEEE Trans. IT.
 - ICLR title: check against the OpenReview/proceedings title.
 - EPFL Parseval work: no status is listed, only a description of the work. Update it if it gets posted or resubmitted.
-- LoRA report link points to theborna.github.io. Check that it still resolves, or host the report on the new site.
-- The personal site (borna-kh.lovable.app) still has the old ICLR title and "Sepehr Kazemi Ranjbar".
+- The personal site (borna-kh.com) still has the old ICLR title and "Sepehr Kazemi Ranjbar".
 - Talks: none listed yet. Add any reading-group or lab talks at Oxford.
